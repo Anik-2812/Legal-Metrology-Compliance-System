@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Legal Metrology Compliance System",
+  "description": "Automated label scanning, mandatory declarations extraction, and rule-based compliance checking under the Legal Metrology (Packaged Commodities) Rules, 2011.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
